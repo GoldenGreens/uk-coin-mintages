@@ -7,6 +7,7 @@ Snapshot of 2026-12-12. The live file, updated as figures change, is at <https:/
 ## Cite it
 
 Collectorists, "UK coin mintages" (dataset), https://collectorists.com/data/uk-coin-mintages, retrieved 2026-12-12. Licensed CC BY-SA 4.0.
+DOI: [10.5281/zenodo.25127063](https://doi.org/10.5281/zenodo.25127063) (all versions).
 
 ## What is in it, and what is not
 
