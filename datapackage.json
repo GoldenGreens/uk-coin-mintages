@@ -1,0 +1,135 @@
+{
+    "name": "uk-coin-mintages",
+    "title": "UK coin mintages",
+    "description": "How many of each British coin were struck, with the source of every figure. 1446 coins.",
+    "homepage": "https://collectorists.com/data/uk-coin-mintages",
+    "version": "2026-12-12",
+    "created": "2026-12-12",
+    "licenses": [
+        {
+            "name": "CC-BY-SA-4.0",
+            "path": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "title": "Creative Commons Attribution-ShareAlike 4.0"
+        }
+    ],
+    "contributors": [
+        {
+            "title": "Collectorists",
+            "path": "https://collectorists.com",
+            "role": "author"
+        }
+    ],
+    "keywords": [
+        "coins",
+        "mintage",
+        "numismatics",
+        "United Kingdom",
+        "Royal Mint"
+    ],
+    "resources": [
+        {
+            "name": "uk-coin-mintages",
+            "path": "uk-coin-mintages.csv",
+            "format": "csv",
+            "mediatype": "text/csv",
+            "encoding": "utf-8",
+            "schema": {
+                "fields": [
+                    {
+                        "name": "id",
+                        "type": "string",
+                        "description": "Our stable identifier for the coin (the last part of its page address)."
+                    },
+                    {
+                        "name": "title",
+                        "type": "string",
+                        "description": "The coin as we name it."
+                    },
+                    {
+                        "name": "issuer",
+                        "type": "string",
+                        "description": "The issuing authority: Kingdom of England, Kingdom of Great Britain, United Kingdom, Commonwealth of England."
+                    },
+                    {
+                        "name": "monarch",
+                        "type": "string",
+                        "description": "The head of state the obverse names, where there is one."
+                    },
+                    {
+                        "name": "denomination",
+                        "type": "string",
+                        "description": "The denomination as collectors write it (50p, £2, Shilling)."
+                    },
+                    {
+                        "name": "year",
+                        "type": "integer",
+                        "description": "The date on the coin. For an undated coin, the first year of its period."
+                    },
+                    {
+                        "name": "year_to",
+                        "type": "integer",
+                        "description": "The last year of an undated coin's period; blank for a dated coin."
+                    },
+                    {
+                        "name": "mint",
+                        "type": "string",
+                        "description": "The mint, where recorded."
+                    },
+                    {
+                        "name": "mint_mark",
+                        "type": "string",
+                        "description": "The mint mark, where there is one."
+                    },
+                    {
+                        "name": "strike",
+                        "type": "string",
+                        "description": "How it was struck: circulating, bu, proof, silver-proof, gold-proof and so on."
+                    },
+                    {
+                        "name": "metal",
+                        "type": "string",
+                        "description": "The metal, where recorded."
+                    },
+                    {
+                        "name": "collection",
+                        "type": "string",
+                        "description": "The set or programme we file it in, where there is one."
+                    },
+                    {
+                        "name": "figure",
+                        "type": "integer",
+                        "description": "The number: a count struck, or an edition limit (see figure_kind)."
+                    },
+                    {
+                        "name": "figure_kind",
+                        "type": "string",
+                        "description": "\"mintage\" for a count struck (for a circulating coin, the circulation mintage), \"edition_limit\" for the most that may be struck of a limited strike, which is not a count of coins made."
+                    },
+                    {
+                        "name": "source",
+                        "type": "string",
+                        "description": "Where the figure came from."
+                    },
+                    {
+                        "name": "source_url",
+                        "type": "string",
+                        "description": "A page where it can be checked, where we may link one (a Wikipedia revision, an ECB page). Royal Mint figures are named without a link."
+                    },
+                    {
+                        "name": "changed_on",
+                        "type": "date",
+                        "description": "The date we last added or corrected this figure, where that was recorded (from 14 November 2026). See /mintage-changes."
+                    },
+                    {
+                        "name": "page_url",
+                        "type": "string",
+                        "description": "The coin's page on collectorists.com."
+                    }
+                ],
+                "primaryKey": [
+                    "id"
+                ]
+            }
+        }
+    ]
+}
