@@ -1,0 +1,11 @@
+{
+  "upload_type": "dataset",
+  "title": "UK coin mintages",
+  "description": "<p>How many of each British coin were struck, 1825 to 2027, with a named source for every figure: a Wikipedia revision (whose tables cite the Royal Mint), the Royal Mint itself, or a citation recorded with the figure. Edition limits of limited strikes are marked as such and are not counts of coins made. No prices or marketplace figures are included.</p><p>The live file, updated as figures change, is at <a href=\"https://collectorists.com/data/uk-coin-mintages\">https://collectorists.com/data/uk-coin-mintages</a>.</p>",
+  "creators": [{"name": "Collectorists"}],
+  "license": "cc-by-sa-4.0",
+  "keywords": ["coins", "numismatics", "mintage", "United Kingdom", "Royal Mint", "open data"],
+  "related_identifiers": [
+    {"identifier": "https://collectorists.com/data/uk-coin-mintages", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}
